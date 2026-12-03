@@ -27,7 +27,7 @@ const teamMembers = [
   ["jedfrey", "Jedfrey Tan", "Chief Revenue Officer"],
   ["lani", 'Laarni "Lani" De Leon', "Chief Administrative Officer"],
   ["mabel", "Mabel De Leon", "Chief Brokerage Relations Officer"],
-  ["alain", "Alain De Leon", "Chief Executive Officer"],
+  ["alain", "Alain De Leon", "Chief Executive Officer (CEO)"],
   ["ryan", "Ryan Catubig", "Principal Architect"],
   ["john", "John Lopo", "Certified Public Accountant"],
   ["torreon", "Atty. Israelito P. Torreon", "Legal Counsel"],

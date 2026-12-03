@@ -63,7 +63,7 @@ export const peopleGroups: PeopleGroup[] = [
     people: [
       {
         name: "Lynie Espiel-Bereso, MiM",
-        role: "Chairman, President & CEO\nEspiel-Bereso Group of Companies",
+        role: "Chairman, President & CEO\nEspiel–Bereso Group of Companies",
         bio: "Visionary entrepreneur and transformational leader driving WELLBUILD and PALMYRA Siargao with faith-led, community-centered growth.",
         fullBio:
           "Lynie Espiel-Bereso is an entrepreneur, transformational leader, and faith-driven philanthropist. As Chairman, President, and CEO of the Espiel–Bereso Group of Companies, she leads businesses grounded in a commitment to empower people and serve communities. She also leads WELLife Network Marketing Corporation, where she helped the company achieve nearly 200% growth during the global pandemic.\n\nThrough WELLife, Lynie has helped thousands of Filipino families access eco-friendly essential products and income opportunities. Her leadership reflects her belief that businesses can create lasting value for people and communities.\n\nFor more than a decade, Lynie has led Tabang May Buhay, a community outreach initiative inspired by her faith and compassion for people in need. She began this work without monetary support from others, funding the efforts from her own pocket. Her humanitarian work has also included Help Rebuild Homes and Tabang Kabataan, supporting families and children in underserved communities.\n\nLynie is also the founder of You Are Not Alone, an advocacy that supports people affected by abusive debt collection and online lending harassment. The initiative helps connect people with appropriate agencies and legal guidance, while affirming every borrower's right to dignity and respect. She hopes to bring You Are Not Alone together with Tabang May Buhay, extending practical support and hope to more people facing hardship.\n\nIn 2024, Lynie founded WELLServe Credit & Savings Cooperative, which was registered with the Cooperative Development Authority (CDA) in 2025. Through savings, credit, and other member services, WELLServe aims to help people pursue their financial goals and build a more secure future.\n\nIn 2025, Lynie founded WELLBuild Development Corporation, a real estate development company focused on creating distinctive communities in the Philippines. Its flagship project, PALMYRA Siargao Resort and Residences, is Siargao's first condominium development. Envisioned as a destination for tourism and island living, Palmyra also aims to create employment and livelihood opportunities for Siargao residents, support local businesses, and contribute to the island's continued growth.\n\nFrom humble beginnings to becoming a multi-awarded business leader, Lynie's journey reflects faith, perseverance, and purpose. She is the author of The Unqualified Leader: Discover the Single Most Important Trait That Can Make Anyone the Best Leader, in which she shares how faith and authentic leadership can help people grow and uplift others.\n\nToday, Chairman LEB leads with vision, compassion, and unwavering faith, guided by the principles of servant leadership. She believes leadership is expressed through listening, serving, and empowering others. Through her businesses and community initiatives, she remains committed to expanding opportunities, uplifting people, and creating lasting impact.",
@@ -89,6 +89,25 @@ export const peopleGroups: PeopleGroup[] = [
         ],
         headshot: headshotLynie,
         slug: "lynie",
+      },
+      {
+        name: "Alain De Leon",
+        role: "Chief Executive Officer (CEO)",
+        bio: 'Business strategist with 31 years of experience transforming mission-critical enterprises across the U.S. Department of Defense.',
+        fullBio:
+          'Alain is a business strategist with 31 years of experience in strengthening and transforming mission-critical enterprises across the U.S. Department of Defense. He specializes in aligning innovative strategy with business objectives, enabling organizations to anticipate emerging risks, modernize operations, and build resilient high-performing environments.\n\nHe is recognized for designing forward-leaning solutions that integrate technology, data, and operational environment to address complex security challenges. His career reflects a rare blend of operational expertise, strategic leadership, and business-minded decision-making, whether driving secure acquisitions, leading organizational integrations, shaping mergers that protect assets, and accelerating growth that enhance enterprise values.\n\nAlain brings a results-driven approach grounded in analytics, collaboration, and entrepreneurial problem-solving skills. His leadership has consistently strengthened organizational agility, optimized resources, and advanced enterprise posture amid rapid technological, regulatory, and geopolitical changes.\n\nHe holds a Bachelor of Science in Electrical Engineering from Cal Poly, San Luis Obispo, and a Master of Science in Systems Engineering from the Naval Postgraduate School in Monterey.',
+        leadershipSnapshot: [
+          '31 years of strategy and transformation experience across the U.S. Department of Defense',
+          'Electrical and systems engineering background from Cal Poly and Naval Postgraduate School',
+          'Leads secure, mission-aligned enterprise modernization in complex environments',
+        ],
+        impactFocus: [
+          'Aligns technology, data, and operations to manage evolving security risks',
+          'Guides acquisitions, integrations, and merger decisions that protect assets and enterprise value',
+          'Strengthens organizational agility amid rapid technological and geopolitical change',
+        ],
+        headshot: headshotAlain,
+        slug: 'alain',
       },
       {
         name: "Dr. Deborah Bereso, RMT, MD",
@@ -203,25 +222,6 @@ export const peopleGroups: PeopleGroup[] = [
         headshot: headshotArchimedes,
         bio: "Board member and incorporator supporting the engineering and development direction of WELLBUILD and PALMYRA Siargao.",
         slug: "archimedes",
-      },
-      {
-        name: "Alain De Leon",
-        role: "Chief Executive Officer",
-        bio: 'Business strategist with 31 years of experience transforming mission-critical enterprises across the U.S. Department of Defense.',
-        fullBio:
-          'Alain is a business strategist with 31 years of experience in strengthening and transforming mission-critical enterprises across the U.S. Department of Defense. He specializes in aligning innovative strategy with business objectives, enabling organizations to anticipate emerging risks, modernize operations, and build resilient high-performing environments.\n\nHe is recognized for designing forward-leaning solutions that integrate technology, data, and operational environment to address complex security challenges. His career reflects a rare blend of operational expertise, strategic leadership, and business-minded decision-making, whether driving secure acquisitions, leading organizational integrations, shaping mergers that protect assets, and accelerating growth that enhance enterprise values.\n\nAlain brings a results-driven approach grounded in analytics, collaboration, and entrepreneurial problem-solving skills. His leadership has consistently strengthened organizational agility, optimized resources, and advanced enterprise posture amid rapid technological, regulatory, and geopolitical changes.\n\nHe holds a Bachelor of Science in Electrical Engineering from Cal Poly, San Luis Obispo, and a Master of Science in Systems Engineering from the Naval Postgraduate School in Monterey.',
-        leadershipSnapshot: [
-          '31 years of strategy and transformation experience across the U.S. Department of Defense',
-          'Electrical and systems engineering background from Cal Poly and Naval Postgraduate School',
-          'Leads secure, mission-aligned enterprise modernization in complex environments',
-        ],
-        impactFocus: [
-          'Aligns technology, data, and operations to manage evolving security risks',
-          'Guides acquisitions, integrations, and merger decisions that protect assets and enterprise value',
-          'Strengthens organizational agility amid rapid technological and geopolitical change',
-        ],
-        headshot: headshotAlain,
-        slug: 'alain',
       },
       {
         name: "Atty. Israelito Torreon",

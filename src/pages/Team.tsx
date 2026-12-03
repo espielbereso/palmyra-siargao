@@ -30,6 +30,7 @@ const getPerson = (namePart: string): TeamPerson | undefined =>
 const isPerson = (person: TeamPerson | undefined): person is TeamPerson => Boolean(person);
 
 const incorporatorChair = getPerson("Lynie");
+const incorporatorCeo = getPerson("Alain");
 const incorporatorBoard = [getPerson("Deborah"), getPerson("Eglesciano"), getPerson("Mabel")].filter(isPerson);
 const incorporatorOfficers = [
   getPerson("Laarni"),
@@ -37,7 +38,6 @@ const incorporatorOfficers = [
   getPerson("Aldrin"),
   getPerson("Archimedes"),
 ].filter(isPerson);
-const projectCeo = getPerson("Alain");
 const projectLead = getPerson("Torreon");
 const projectTeam = [
   getPerson("Emilie"),
@@ -235,6 +235,12 @@ const Team = () => {
               </ScrollReveal>
             )}
 
+            {incorporatorCeo && (
+              <ScrollReveal className="mt-8 flex justify-center">
+                <TeamPersonCard person={incorporatorCeo} />
+              </ScrollReveal>
+            )}
+
             <div className="mx-auto mt-12 grid max-w-4xl grid-cols-1 justify-items-center gap-5 sm:grid-cols-3 sm:gap-6 lg:gap-8">
               {incorporatorBoard.map((person, index) => (
                 <ScrollReveal key={person.name} delay={index * 0.06}>
@@ -261,12 +267,6 @@ const Team = () => {
               />
               <h3 className="text-2xl uppercase tracking-[0.1em] md:text-3xl">Project Development Team</h3>
             </ScrollReveal>
-
-            {projectCeo && (
-              <ScrollReveal className="mt-8 flex justify-center">
-                <TeamPersonCard person={projectCeo} />
-              </ScrollReveal>
-            )}
 
             {projectLead && (
               <ScrollReveal className="mt-8 flex justify-center">
