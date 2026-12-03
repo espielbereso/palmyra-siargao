@@ -222,6 +222,18 @@ export const updatesContent: UpdatesContent = {
       ],
     },
     {
+      type: "Planning & Coordination",
+      title: "Turning plans into progress",
+      date: "August 2, 2026",
+      note: "A look back at yesterday's coordination meeting as work continues on Palmyra Siargao Resort & Residences. Every discussion brings the project a step closer to reality. The journey continues. Stay tuned for more updates.",
+      links: [
+        {
+          label: "View video",
+          url: "https://www.facebook.com/share/r/19mU5e8rNa/",
+        },
+      ],
+    },
+    {
       type: "Partnership",
       title: "Official signing of brand endorser Elias J. Tv.",
       date: "August 4, 2026",
@@ -242,6 +254,74 @@ export const updatesContent: UpdatesContent = {
         {
           label: "View Facebook post",
           url: "https://www.facebook.com/share/p/1J1nPT8wt9/",
+        },
+      ],
+    },
+    {
+      type: "Community & Government",
+      title: "Courtesy call with Cong. Lalo Matugas",
+      date: "September 5, 2026",
+      note: "A meaningful courtesy call with Cong. Lalo Matugas. An opportunity to connect, exchange insights, and strengthen relationships as PALMYRA Siargao continues to move forward with its vision.",
+      links: [
+        {
+          label: "View Facebook post",
+          url: "https://www.facebook.com/share/p/1Ec9GZCiB7/",
+        },
+      ],
+    },
+    {
+      type: "Site Inspection",
+      title: "DENR Site Inspection & Compliance Assessment",
+      date: "October 2, 2026",
+      note: "DENR site inspection at Palmyra Siargao, focusing on environmental compliance, site assessment, and responsible development.",
+      links: [
+        {
+          label: "View Facebook post",
+          url: "https://www.facebook.com/share/p/18bBUPiUFQ/",
+        },
+      ],
+    },
+    {
+      type: "Community",
+      title: "Building Progress. Connecting Communities.",
+      date: "October 8, 2026",
+      note: "At Palmyra Siargao, progress goes beyond development. Through WELLBuild Development Corporation, we're proud to help turn Barangay Cancohoy's long-awaited Farm-to-Market Road into reality—creating better access and new opportunities for the local community. More than building roads, we're building connections and growing together.",
+      links: [
+        {
+          label: "View Facebook post",
+          url: "https://www.facebook.com/palmyrasiargao/posts/pfbid02ZfaqRSzcpmrLNukUw2fmGZWfSxVt6JhL2fURZicw2Lxgfbjh1UqmPmCAkBUaWj8il",
+        },
+      ],
+    },
+    {
+      type: "Project Update",
+      title: "Project update",
+      date: "October 19, 2026",
+      note: "Visited China to explore quality materials, modern building solutions, and innovative designs that will help bring our vision to life.",
+      links: [
+        {
+          label: "Facebook post 1",
+          url: "https://www.facebook.com/share/p/1ALeVmxuzY/",
+        },
+        {
+          label: "Video",
+          url: "https://www.facebook.com/share/r/1CvmQx9bWw/",
+        },
+        {
+          label: "Facebook post 2",
+          url: "https://www.facebook.com/share/p/1C4cst5hUR/",
+        },
+      ],
+    },
+    {
+      type: "Site Development",
+      title: "The vision is becoming more tangible",
+      date: "November 3, 2026",
+      note: "The site is steadily evolving, each phase of work bringing us closer to the PALMYRA SIARGAO we have imagined. We're taking you behind the scenes to see how far we've come. What was once a vision on paper is gradually finding its place in the landscape of Siargao.",
+      links: [
+        {
+          label: "View Facebook post",
+          url: "https://www.facebook.com/share/p/1KHvyW4wsK/",
         },
       ],
     },
