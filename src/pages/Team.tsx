@@ -37,11 +37,11 @@ const incorporatorOfficers = [
   getPerson("Aldrin"),
   getPerson("Archimedes"),
 ].filter(isPerson);
+const projectCeo = getPerson("Alain");
 const projectLead = getPerson("Torreon");
 const projectTeam = [
   getPerson("Emilie"),
   getPerson("John Michael"),
-  getPerson("Alain"),
   getPerson("Peter"),
 ].filter(isPerson);
 
@@ -64,7 +64,7 @@ const TeamPersonCard = ({ person }: { person: TeamPerson }) => {
       </div>
       <div className="px-2 pb-2 pt-3 text-center">
         <h3 className="text-sm leading-tight md:text-base">{person.name}</h3>
-        <p className="mt-1 font-label text-[9px] uppercase leading-snug tracking-[0.08em] text-muted-foreground md:text-[10px]">
+        <p className="mt-1 whitespace-pre-line font-label text-[9px] uppercase leading-snug tracking-[0.08em] text-muted-foreground md:text-[10px]">
           {person.role}
         </p>
       </div>
@@ -262,13 +262,19 @@ const Team = () => {
               <h3 className="text-2xl uppercase tracking-[0.1em] md:text-3xl">Project Development Team</h3>
             </ScrollReveal>
 
+            {projectCeo && (
+              <ScrollReveal className="mt-8 flex justify-center">
+                <TeamPersonCard person={projectCeo} />
+              </ScrollReveal>
+            )}
+
             {projectLead && (
               <ScrollReveal className="mt-8 flex justify-center">
                 <TeamPersonCard person={projectLead} />
               </ScrollReveal>
             )}
 
-            <div className="mx-auto mt-12 grid max-w-7xl grid-cols-1 justify-items-center gap-5 sm:grid-cols-2 lg:grid-cols-4 lg:gap-8">
+            <div className="mx-auto mt-8 grid max-w-4xl grid-cols-1 justify-items-center gap-5 sm:grid-cols-3 sm:gap-6 lg:gap-8">
               {projectTeam.map((person, index) => (
                 <ScrollReveal key={`${person.name}-project`} delay={index * 0.06}>
                   <TeamPersonCard person={person} />

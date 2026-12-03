@@ -16,7 +16,7 @@ const projectDescription =
   "PALMYRA Siargao is a conscious island sanctuary and integrated resort-residence project in Barangay Cancohoy, Del Carmen, Siargao Island, Philippines. It is a project of WELLBUILD Development Corporation.";
 
 const teamMembers = [
-  ["lynie", "Lynie Espiel-Bereso, MiM", "Chairman & Chief Executive Officer"],
+  ["lynie", "Lynie Espiel-Bereso, MiM", "Chairman, President & CEO, Espiel–Bereso Group of Companies"],
   ["deborah", "Dr. Deborah Micah Espiel Bereso", "Vice-Chairman"],
   [
     "boboy",
@@ -27,7 +27,7 @@ const teamMembers = [
   ["jedfrey", "Jedfrey Tan", "Chief Revenue Officer"],
   ["lani", 'Laarni "Lani" De Leon', "Chief Administrative Officer"],
   ["mabel", "Mabel De Leon", "Chief Brokerage Relations Officer"],
-  ["alain", "Alain De Leon", "Chief Security Officer"],
+  ["alain", "Alain De Leon", "Chief Executive Officer"],
   ["ryan", "Ryan Catubig", "Principal Architect"],
   ["john", "John Lopo", "Certified Public Accountant"],
   ["torreon", "Atty. Israelito P. Torreon", "Legal Counsel"],
